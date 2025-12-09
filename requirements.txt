@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+celery[redis]
+redis
+opencv-python-headless
+numpy
+Pillow
+python-multipart
+requests
+torch --index-url https://download.pytorch.org/whl/cpu
+torchvision --index-url https://download.pytorch.org/whl/cpu
+# For production GPU, remove --index-url ...cpu from above lines
+realesrgan
+timm
+
